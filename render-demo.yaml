@@ -1,0 +1,13 @@
+# Render blueprint for the DEMO: free instance, no disk, no secrets needed.
+# Every restart / redeploy / wake-up reloads demo-data/demo-backup.zip, so visitors always see the same data.
+services:
+  - type: web
+    name: eln-demo
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: ELN_DEMO
+        value: "1"
+      - key: TZ
+        value: America/Los_Angeles
