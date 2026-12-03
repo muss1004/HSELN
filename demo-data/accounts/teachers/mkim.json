@@ -1,0 +1,12 @@
+{
+ "name": "Mr. Musong Kim",
+ "username": "mkim",
+ "mustChangePassword": false,
+ "subjects": [
+  "Chemistry"
+ ],
+ "pw": {
+  "salt": "917b0c7d7dcc954798455fe680af957f",
+  "hash": "159143c72884a2adcb53c29de8695ec1dd3086017a0e0d12b15b82d08f35af36"
+ }
+}

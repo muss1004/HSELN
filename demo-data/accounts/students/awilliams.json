@@ -1,0 +1,9 @@
+{
+ "name": "ALICE WILLIAMS",
+ "username": "awilliams",
+ "mustChangePassword": true,
+ "pw": {
+  "salt": "edc010431bb807f54c3c1f866e658827",
+  "hash": "0fb2f0ce2c0e294c8a5e7a06951da7587fc0128b99c6403cb63612da5a76b3c3"
+ }
+}

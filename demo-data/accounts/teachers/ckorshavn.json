@@ -1,0 +1,12 @@
+{
+ "name": "Mr. Conner Korshavn",
+ "username": "ckorshavn",
+ "mustChangePassword": true,
+ "subjects": [
+  "Chemistry"
+ ],
+ "pw": {
+  "salt": "8f26aa3cf4db764911bd082f37821b9e",
+  "hash": "48a376abcac9dbd8d85d35b158cd2f23d714ac3a4f1f4926717428e02eb2f310"
+ }
+}

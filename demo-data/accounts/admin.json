@@ -1,0 +1,8 @@
+{
+ "username": "admin",
+ "mustChangePassword": false,
+ "pw": {
+  "salt": "7c7b7c79f0e4b4a6ead1622c13517600",
+  "hash": "eeafb28240f5598cad1ce04abd256638842f5edc27854bbc86c729bb965eb33c"
+ }
+}

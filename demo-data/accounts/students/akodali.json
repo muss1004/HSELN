@@ -1,0 +1,9 @@
+{
+ "name": "ARVIN KODALI",
+ "username": "akodali",
+ "mustChangePassword": true,
+ "pw": {
+  "salt": "26d0387551c934af34b3b6cea0178f00",
+  "hash": "0c72614cf5b00f3eca1454fdbf610739a47714fb822fef7571465ddb670d39b5"
+ }
+}
