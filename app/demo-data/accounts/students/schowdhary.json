@@ -1,0 +1,9 @@
+{
+ "name": "SMIRA CHOWDHARY",
+ "username": "schowdhary",
+ "mustChangePassword": true,
+ "pw": {
+  "salt": "95505342d10f0c572f82453dd780fb40",
+  "hash": "3e2d8dcc2c80a35db14237fa74543d47a6e5b1986ce11df1a583d233e39af712"
+ }
+}
