@@ -1,9 +1,0 @@
-{
- "name": "JUSTIN LIU",
- "username": "jliu",
- "mustChangePassword": true,
- "pw": {
-  "salt": "9c939373c7fa6726a1c31df7f63d55a8",
-  "hash": "0ac70b89df84aec1f7954e5f5d9c7145736fbbe0a0fa1de2ec4c4fc1ac9c4cae"
- }
-}

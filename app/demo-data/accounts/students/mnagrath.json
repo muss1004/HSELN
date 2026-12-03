@@ -1,9 +1,0 @@
-{
- "name": "MANYA NAGRATH",
- "username": "mnagrath",
- "mustChangePassword": true,
- "pw": {
-  "salt": "3adbad1f80cc07a810d4a8088110e5e6",
-  "hash": "e4e6faba14f408fe30313d6638fa8aa79e476fc30429ae5eb54eee03f15daef4"
- }
-}

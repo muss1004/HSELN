@@ -1,9 +1,0 @@
-{
- "name": "IAN CHOW",
- "username": "ichow",
- "mustChangePassword": true,
- "pw": {
-  "salt": "415987efb5eedf07748cdb923dbba799",
-  "hash": "729c1f4b7d26757b437b2fba96b58ba77c3d0c49c4f93a29fde5db801313b1da"
- }
-}

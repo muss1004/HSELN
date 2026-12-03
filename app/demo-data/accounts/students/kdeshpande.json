@@ -1,9 +1,0 @@
-{
- "name": "KASHYAPI DESHPANDE",
- "username": "kdeshpande",
- "mustChangePassword": true,
- "pw": {
-  "salt": "c363ff5ef00d3a7faf42b8c340aa3411",
-  "hash": "991a95a442f78420cb5bad952843a4ccf8d963c26aae5fe5d905d2b4485cb736"
- }
-}

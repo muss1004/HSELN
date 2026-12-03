@@ -1,9 +1,0 @@
-{
- "name": "SAHANA SUDHAGAR",
- "username": "ssudhagar",
- "mustChangePassword": true,
- "pw": {
-  "salt": "e82363fe085eaa95ab3efc37acc32423",
-  "hash": "a545110296c05784dbe9328d784d52a3459e6b2c4827f70fd9a0d047fe0e61e6"
- }
-}

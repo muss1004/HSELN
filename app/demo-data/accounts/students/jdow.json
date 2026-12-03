@@ -1,9 +1,0 @@
-{
- "name": "Jane Dow",
- "username": "jdow",
- "mustChangePassword": false,
- "pw": {
-  "salt": "5aed783331cb7b406ce82637749f33d8",
-  "hash": "707a9d4d144d6f99fa811982a899d759b90d07b86678b3f540e743e4495c2437"
- }
-}

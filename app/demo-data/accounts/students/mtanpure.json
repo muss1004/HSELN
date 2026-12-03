@@ -1,9 +1,0 @@
-{
- "name": "MAHIKA TANPURE",
- "username": "mtanpure",
- "mustChangePassword": true,
- "pw": {
-  "salt": "6dc364ea1abfafad2333f26c17d10d16",
-  "hash": "76b406e86921689e1a4b28ffb86b87e847437fba90e99350acd1c2e0d0272688"
- }
-}
