@@ -1,0 +1,9 @@
+{
+ "name": "ROY XING",
+ "username": "rxing",
+ "mustChangePassword": true,
+ "pw": {
+  "salt": "e247b318d8122d49b2665e12abcea1b6",
+  "hash": "38a4c7fa4ef5aa7da1590d579f411b3ddccae1b0d12ebee9ae1988a36778cab8"
+ }
+}

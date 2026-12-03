@@ -1,0 +1,12 @@
+{
+ "name": "Mr. Brain Wikrent",
+ "username": "bwikrent",
+ "mustChangePassword": true,
+ "subjects": [
+  "Chemistry"
+ ],
+ "pw": {
+  "salt": "9b03876125ce1e3a38d87663148f30fc",
+  "hash": "6ba8d4252751ce0a6972afffe3a215a10d984f83ab1f8590296c5d8cf9342fe1"
+ }
+}

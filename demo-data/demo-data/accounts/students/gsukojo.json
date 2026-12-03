@@ -1,0 +1,9 @@
+{
+ "name": "GLORIA SUKOJO",
+ "username": "gsukojo",
+ "mustChangePassword": true,
+ "pw": {
+  "salt": "ccbcd9d1d6a78a117240953cc81b80cb",
+  "hash": "be4ec23d36a495f3c29e7042a881abcec2152558ce0188058eb0b7d0944a5a9a"
+ }
+}

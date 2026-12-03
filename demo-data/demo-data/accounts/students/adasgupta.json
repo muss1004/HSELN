@@ -1,0 +1,9 @@
+{
+ "name": "ANUSHKA DASGUPTA",
+ "username": "adasgupta",
+ "mustChangePassword": true,
+ "pw": {
+  "salt": "983bf3d005676cd17c809a5fb2f33a60",
+  "hash": "4062b69ee32d79989c03aa880197397d4befc1a9dadc9369fa45cbb55d9ccd08"
+ }
+}

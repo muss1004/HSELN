@@ -1,0 +1,9 @@
+{
+ "name": "AARYA PATHAK",
+ "username": "apathak",
+ "mustChangePassword": true,
+ "pw": {
+  "salt": "f4e8f2ba2a2459e382bd3ea03541b73a",
+  "hash": "41cf291ecb600f0a331fde647b61c8c44afed347fd1ba243031a9fec16d5f7c6"
+ }
+}
