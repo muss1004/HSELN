@@ -1,9 +1,0 @@
-{
- "name": "CAEL WEBER",
- "username": "cweber",
- "mustChangePassword": true,
- "pw": {
-  "salt": "14c660d79e3222e27e41a0114813395b",
-  "hash": "c490d437e24208e70985003ceddfd979a4261ab7a121fcbbbe7e7c8ae046adfa"
- }
-}

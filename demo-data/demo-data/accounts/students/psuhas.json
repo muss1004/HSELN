@@ -1,9 +1,0 @@
-{
- "name": "PRAVEIT SUHAS",
- "username": "psuhas",
- "mustChangePassword": true,
- "pw": {
-  "salt": "0e546717f07c16407d3988659fb8cfaa",
-  "hash": "b1107207aab91c0a43f8c6f5bb8aa69d6587930eacd3cc28b0efde6ad31e70f3"
- }
-}

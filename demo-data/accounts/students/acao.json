@@ -1,9 +1,0 @@
-{
- "name": "ANTHONY CAO",
- "username": "acao",
- "mustChangePassword": true,
- "pw": {
-  "salt": "e3ffb0b46676aa60b6e74e85bcba1bb2",
-  "hash": "69a22e2fb51ee135ebbfb22a2206cb6f76f9bd50bdc80bd875ece7faf035bc47"
- }
-}

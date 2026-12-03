@@ -1,9 +1,0 @@
-{
- "name": "GRACE ZHENG",
- "username": "gzheng",
- "mustChangePassword": true,
- "pw": {
-  "salt": "37d695ce3e568765aaa5294909d77cd1",
-  "hash": "ee160db9b6583ff46e98fe7d4a89735d0128319da03aca49a2913245c980eb5c"
- }
-}

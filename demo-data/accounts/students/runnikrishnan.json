@@ -1,9 +1,0 @@
-{
- "name": "RIYA UNNIKRISHNAN",
- "username": "runnikrishnan",
- "mustChangePassword": true,
- "pw": {
-  "salt": "6a846a347b83a3a2cc3a5d9e07b2e965",
-  "hash": "381498a9782955120683aa2afbb1a0ebe61b1fc014299d3bff910c8074f423d2"
- }
-}

@@ -1,9 +1,0 @@
-{
- "name": "EMILY HE",
- "username": "ehe",
- "mustChangePassword": true,
- "pw": {
-  "salt": "4ee25c53dd8b48e9f03e255067fb57d7",
-  "hash": "9f198108f5c3730e23994536e535f513c13e41723ffac5b0f72160d24a23a913"
- }
-}

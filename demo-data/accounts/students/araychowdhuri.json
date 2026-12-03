@@ -1,9 +1,0 @@
-{
- "name": "ARJUN RAYCHOWDHURI",
- "username": "araychowdhuri",
- "mustChangePassword": true,
- "pw": {
-  "salt": "84a26965ed63378d97c94066b4677970",
-  "hash": "69455386378a86bd807455627461b0abed08a097f1da50486495f2bec2180460"
- }
-}

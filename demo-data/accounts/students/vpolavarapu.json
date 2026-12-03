@@ -1,9 +1,0 @@
-{
- "name": "VENUKA POLAVARAPU",
- "username": "vpolavarapu",
- "mustChangePassword": true,
- "pw": {
-  "salt": "6dd4b567fd6789007028ce8038dba578",
-  "hash": "54d4d90a50d0dcbf299cffff0d8799eb53e588d24ad5aa0834b0054e6a91cc4c"
- }
-}

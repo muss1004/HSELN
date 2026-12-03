@@ -1,9 +1,0 @@
-{
- "name": "SAKET TOSHNIWAL",
- "username": "stoshniwal",
- "mustChangePassword": true,
- "pw": {
-  "salt": "cbc948db619b363e12a695186743545a",
-  "hash": "bc9a12664122cd3d3b743293a9b436e9eb823646f7056b6462c68d7d9d2d514e"
- }
-}
